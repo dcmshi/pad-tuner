@@ -42,3 +42,7 @@ npm test        # protocol, pad client and page, all against the simulator
 npm run lint
 npm run build   # static files in dist/
 ```
+
+## License
+
+[MIT](LICENSE)
